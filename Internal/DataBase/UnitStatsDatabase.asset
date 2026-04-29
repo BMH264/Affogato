@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1cae1a8303378149b05257d7a3fc722, type: 3}
+  m_Name: UnitStatsDatabase
+  m_EditorClassIdentifier: 
+  DataList:
+  - name: Player
+    Species: ???
+    elementalType: 0
+    maxHealth: 5000
+    maxStamina: 50
+    offense: 30
+    defense: 20
+    typeDefense: 20
+    isElemental: 0
+    isNocturnal: 0
+  - name: Jumping Flower
+    Species: Ggot
+    elementalType: 4
+    maxHealth: 100
+    maxStamina: 50
+    offense: 20
+    defense: 15
+    typeDefense: 30
+    isElemental: 0
+    isNocturnal: 1
+  - name: Flower Gardener
+    Species: GgotMan
+    elementalType: 4
+    maxHealth: 1500
+    maxStamina: 50
+    offense: 30
+    defense: 20
+    typeDefense: 20
+    isElemental: 0
+    isNocturnal: 1
